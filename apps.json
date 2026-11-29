@@ -133,5 +133,6 @@
   "contains_ads": false,
   "developer": "Apps Store",
   "updated": "28 نوفمبر 2026"
- }
+ },
+ {"name":"الآلة الحاسبة العلمية (Casio fx-991)","desc":"حاسبة علمية بشكل Casio fx-991 بالعربي والإنجليزي: ٤٦ زر و٥٩ دالة و٨٢ معادلة و١٩٧ وحدة، رسم، مصفوفات، إحصاء. من غير إنترنت. نسخة تجريبية: لم تُتحقق على هاتف حقيقي بعد.","version":"3.0","size":"41 KB","icon":"https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-3.0/3-calc-icon.png","apk":"https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-3.0/2-scientific-calculator-3.0.apk","sha256":"a56b3539b6c450b1561aa3f9a3258c51018fc24e1850a44710ee603be451d81a","code":3,"pkg":"com.ahmed.calc","perms":["لا يحتاج أي أذونات"],"beta":true,"category":"أدوات","contains_ads":false,"developer":"Apps Store","updated":"29 نوفمبر 2026","whats_new":"النسخة الأولى على المتجر: ٤٦ زر وSHIFT/ALPHA، حل معادلات، تحويل وحدات، ثوابت وجدول دوري.","locked":false}
 ]
