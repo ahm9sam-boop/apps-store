@@ -32,24 +32,53 @@
  },
  {
   "name": "ذاكر بذكاء - مساعد المذاكرة الذكي",
-  "desc": "تفريغ المحاضرات، تلخيص، اختبارات، بطاقات مراجعة وخرائط ذهنية بـ 10 لغات. يحتاج إنترنت. (قيد التطوير)",
-  "version": "1.1.2",
-  "size": "3.7 MB",
+  "desc": "تطبيق أندرويد أصلي (Native): مساعد ذكي، تلخيص، اختبارات، بطاقات مراجعة، خرائط ذهنية، تفريغ محاضرات، قراءة PDF وصور، يوتيوب، خطة دراسة وتصدير Anki، بـ 10 لغات. يحتاج إنترنت. نسخة تجريبية قيد الاختبار.",
+  "version": "2.1.1",
+  "size": "10.3 MB",
   "icon": "https://raw.githubusercontent.com/ahm9sam-boop/zakir-bezaka-global/main/public/pwa-192x192.png",
-  "apk": "",
-  "sha256": "",
-  "code": 10102,
+  "apk": "https://github.com/ahm9sam-boop/apps-store/releases/download/zakir-2.1.1/1-zakir-smart-2.1.1.apk",
+  "sha256": "c2a25a24570674a9c65e23bb106c7864b23bbca2c36209679353e6db6d5e478a",
+  "code": 20101,
   "pkg": "com.zakir.smart",
   "perms": [
    "الإنترنت (للاتصال بالخدمة)",
    "الإشعارات (تذكيرات المذاكرة)",
    "تنبيهات دقيقة (مواعيد التذكير)",
    "الاهتزاز",
-   "التشغيل بعد إعادة تشغيل الجهاز (لاستمرار التذكيرات)"
+   "التشغيل بعد إعادة تشغيل الجهاز (لاستمرار التذكيرات)",
+   "الميكروفون (لتسجيل المحاضرات)"
   ],
-  "locked": true,
+  "locked": false,
   "category": "تعليم",
-  "developer": "Apps Store"
+  "developer": "Apps Store",
+  "beta": true,
+  "updated": "1 ديسمبر 2026",
+  "whats_new": "أول نسخة أصلية (Native) من ذاكر بذكاء: كل الشاشات جديدة، 10 لغات، تصدير Anki، رسائل خطأ واضحة. لو حصلت مشكلة ثبّت النسخة السابقة الموجودة تحت (لازم تحذف النسخة الحالية الأول لأن رقمها أقدم)."
+ },
+ {
+  "name": "ذاكر بذكاء - النسخة السابقة 2.0.0 (احتياطية)",
+  "desc": "النسخة الأصلية السابقة (2.0.0) كاحتياط لو النسخة 2.1.1 فيها مشكلة. لتثبيتها فوق 2.1.1 لازم تحذف النسخة الحالية الأول.",
+  "version": "2.0.0",
+  "size": "10.3 MB",
+  "icon": "https://raw.githubusercontent.com/ahm9sam-boop/zakir-bezaka-global/main/public/pwa-192x192.png",
+  "apk": "https://github.com/ahm9sam-boop/apps-store/releases/download/zakir-2.1.1/2-zakir-smart-2.0.0-previous.apk",
+  "sha256": "2569aca95c6efc3d5abbefd8c680221192688d4bc5388903e266f65f560beea8",
+  "code": 20000,
+  "pkg": "com.zakir.smart.previous",
+  "perms": [
+   "الإنترنت (للاتصال بالخدمة)",
+   "الإشعارات (تذكيرات المذاكرة)",
+   "تنبيهات دقيقة (مواعيد التذكير)",
+   "الاهتزاز",
+   "التشغيل بعد إعادة تشغيل الجهاز (لاستمرار التذكيرات)",
+   "الميكروفون (لتسجيل المحاضرات)"
+  ],
+  "locked": false,
+  "category": "تعليم",
+  "developer": "Apps Store",
+  "beta": true,
+  "updated": "1 ديسمبر 2026",
+  "whats_new": "نسخة احتياطية قديمة. الأحدث هي 2.1.1."
  },
  {
   "name": "ملفاتي قارئ PDF",
@@ -134,5 +163,31 @@
   "developer": "Apps Store",
   "updated": "28 نوفمبر 2026"
  },
-{"name":"الآلة الحاسبة العلمية (Casio fx-991)","desc":"حاسبة علمية بشكل Casio fx-991: شاشة طبيعية للكسور والجذور، أعداد مركبة، ومن قائمة MODE: معادلات، Base-N، مصفوفات، متجهات، إحصاء، توزيعات، رسم، ٥٤ وحدة، ٨٢ قانون، ٣١ حاسبة يومية، ٥٥ ثابت، الجدول الدوري (١١٨). من غير إنترنت. نسخة تجريبية: لم تُجرَّب على هاتف حقيقي بعد.","version":"5.0","size":"97 KB","icon":"https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-3.0/6-6-calc-icon-v2.png","apk":"https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/2-scientific-calculator-5.0.apk","sha256":"62d994dc9e0176fee7001d147cc154debac9ab4ec3f0d5eff4cc8edf2ff7db6c","code":5,"pkg":"com.ahmed.calc","perms":["الاهتزاز (مع ضغط الأزرار)"],"beta":true,"category":"أدوات","contains_ads":false,"developer":"Apps Store","updated":"30 نوفمبر 2026","whats_new":"تحديث فوق النسخة 4 من غير حذف: أدوات MODE كاملة (معادلات، مصفوفات، متجهات، إحصاء، توزيعات، رسم، وحدات، قوانين، جدول دوري)، شاشة طبيعية، أعداد مركبة. ناقص: قالب Π وتقاطع الرسم وترجمة كاملة.","locked":false,"screenshots":["https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/3-v5-natural-fraction.png","https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/4-v5-graph.png","https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/5-v5-equation.png","https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/6-v5-mode-menu.png"]}
+ {
+  "name": "الآلة الحاسبة العلمية (Casio fx-991)",
+  "desc": "حاسبة علمية بشكل Casio fx-991: شاشة طبيعية للكسور والجذور، أعداد مركبة، ومن قائمة MODE: معادلات، Base-N، مصفوفات، متجهات، إحصاء، توزيعات، رسم، ٥٤ وحدة، ٨٢ قانون، ٣١ حاسبة يومية، ٥٥ ثابت، الجدول الدوري (١١٨). من غير إنترنت. نسخة تجريبية: لم تُجرَّب على هاتف حقيقي بعد.",
+  "version": "5.0",
+  "size": "97 KB",
+  "icon": "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-3.0/6-6-calc-icon-v2.png",
+  "apk": "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/2-scientific-calculator-5.0.apk",
+  "sha256": "62d994dc9e0176fee7001d147cc154debac9ab4ec3f0d5eff4cc8edf2ff7db6c",
+  "code": 5,
+  "pkg": "com.ahmed.calc",
+  "perms": [
+   "الاهتزاز (مع ضغط الأزرار)"
+  ],
+  "beta": true,
+  "category": "أدوات",
+  "contains_ads": false,
+  "developer": "Apps Store",
+  "updated": "30 نوفمبر 2026",
+  "whats_new": "تحديث فوق النسخة 4 من غير حذف: أدوات MODE كاملة (معادلات، مصفوفات، متجهات، إحصاء، توزيعات، رسم، وحدات، قوانين، جدول دوري)، شاشة طبيعية، أعداد مركبة. ناقص: قالب Π وتقاطع الرسم وترجمة كاملة.",
+  "locked": false,
+  "screenshots": [
+   "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/3-v5-natural-fraction.png",
+   "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/4-v5-graph.png",
+   "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/5-v5-equation.png",
+   "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/6-v5-mode-menu.png"
+  ]
+ }
 ]
