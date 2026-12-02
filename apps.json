@@ -31,37 +31,6 @@
   ]
  },
  {
-  "name": "نور الإسلام - النسخة السابقة 1.9.3 (احتياطية)",
-  "desc": "نسخة احتياطية بالشكل الجديد (native). الأحدث بالشكل القديم هي 1.9.4.",
-  "version": "1.9.3",
-  "size": "4.9 MB",
-  "icon": "noorislam.png",
-  "apk": "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.9.3/2-noorislam.apk",
-  "sha256": "22d5b38bd7017d9127a91dde5ff60cd2d0432534dfb1dc29c20499523ef7b564",
-  "code": 23,
-  "pkg": "io.github.ahm9sam.noorislam",
-  "category": "كتب ومراجع",
-  "contains_ads": true,
-  "developer": "Apps Store",
-  "updated": "28 نوفمبر 2026",
-  "perms": [
-   "الإنترنت",
-   "الموقع التقريبي والدقيق",
-   "حالة الشبكة",
-   "الإشعارات",
-   "التنبيهات والتذكيرات الدقيقة",
-   "التشغيل عند إقلاع الجهاز",
-   "معرّف الإعلانات",
-   "البقاء نشطاً في الخلفية"
-  ],
-  "whats_new": "نسخة احتياطية قديمة بالشكل الجديد. الأحدث هي 1.9.4.",
-  "screenshots": [
-   "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.8.3/6-noorislam-home.png",
-   "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.8.3/7-noorislam-quran.png",
-   "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.8.3/8-noorislam-azkar.png"
-  ]
- },
- {
   "name": "ذاكر بذكاء - مساعد المذاكرة الذكي",
   "desc": "تطبيق أندرويد أصلي (Native): مساعد ذكي، تلخيص، اختبارات، بطاقات مراجعة، خرائط ذهنية، تفريغ محاضرات، قراءة PDF وصور، يوتيوب، خطة دراسة وتصدير Anki، بـ 10 لغات. يحتاج إنترنت. نسخة تجريبية قيد الاختبار.",
   "version": "2.1.1",
@@ -85,31 +54,6 @@
   "beta": true,
   "updated": "1 ديسمبر 2026",
   "whats_new": "أول نسخة أصلية (Native) من ذاكر بذكاء: كل الشاشات جديدة، 10 لغات، تصدير Anki، رسائل خطأ واضحة. لو حصلت مشكلة ثبّت النسخة السابقة الموجودة تحت (لازم تحذف النسخة الحالية الأول لأن رقمها أقدم)."
- },
- {
-  "name": "ذاكر بذكاء - النسخة السابقة 2.0.0 (احتياطية)",
-  "desc": "النسخة الأصلية السابقة (2.0.0) كاحتياط لو النسخة 2.1.1 فيها مشكلة. لتثبيتها فوق 2.1.1 لازم تحذف النسخة الحالية الأول.",
-  "version": "2.0.0",
-  "size": "10.3 MB",
-  "icon": "https://raw.githubusercontent.com/ahm9sam-boop/zakir-bezaka-global/main/public/pwa-192x192.png",
-  "apk": "https://github.com/ahm9sam-boop/apps-store/releases/download/zakir-2.1.1/2-zakir-smart-2.0.0-previous.apk",
-  "sha256": "2569aca95c6efc3d5abbefd8c680221192688d4bc5388903e266f65f560beea8",
-  "code": 20000,
-  "pkg": "com.zakir.smart.previous",
-  "perms": [
-   "الإنترنت (للاتصال بالخدمة)",
-   "الإشعارات (تذكيرات المذاكرة)",
-   "تنبيهات دقيقة (مواعيد التذكير)",
-   "الاهتزاز",
-   "التشغيل بعد إعادة تشغيل الجهاز (لاستمرار التذكيرات)",
-   "الميكروفون (لتسجيل المحاضرات)"
-  ],
-  "locked": false,
-  "category": "تعليم",
-  "developer": "Apps Store",
-  "beta": true,
-  "updated": "1 ديسمبر 2026",
-  "whats_new": "نسخة احتياطية قديمة. الأحدث هي 2.1.1."
  },
  {
   "name": "ملفاتي قارئ PDF",
