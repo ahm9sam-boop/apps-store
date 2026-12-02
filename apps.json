@@ -2,12 +2,12 @@
  {
   "name": "تطبيق القرآن الكريم والأحاديث الشريفة",
   "desc": "القرآن كاملاً بدون إنترنت، الأذكار، مواقيت الصلاة، القبلة، السيرة وقصص الأنبياء وأكثر.",
-  "version": "1.9.4",
+  "version": "1.9.5",
   "size": "4.9 MB",
   "icon": "noorislam.png",
-  "apk": "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.9.4/1-noorislam.apk",
-  "sha256": "724ab7c8692a0e980b989fc4359300d05e691ef4326f12a7acafab5bda0b5f25",
-  "code": 24,
+  "apk": "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.9.5/1-1-noorislam.apk",
+  "sha256": "143554d8d3c6c301540eec24f827c07d8e6af55a859820d6a9a221ce5cba252c",
+  "code": 25,
   "pkg": "io.github.ahm9sam.noorislam",
   "category": "كتب ومراجع",
   "contains_ads": true,
@@ -23,7 +23,7 @@
    "معرّف الإعلانات",
    "البقاء نشطاً في الخلفية"
   ],
-  "whats_new": "رجعنا الشكل القديم والمحتوى القديم بالكامل (نفس نسخة 1.8.3). اللي عنده 1.9.3 هيتحدث عادي؛ اللي عنده نسخة أقدم يحذفها الأول لأن مفتاح التوقيع اتغير.",
+  "whats_new": "إصلاح: شلنا رسالة \"نسخة غير رسمية\" اللي كانت بتمنع التطبيق يفتح. نفس الشكل والمحتوى القديم، وبيتحدث فوق 1.9.4 و1.9.3 عادي بدون حذف.",
   "screenshots": [
    "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.8.3/6-noorislam-home.png",
    "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.8.3/7-noorislam-quran.png",
