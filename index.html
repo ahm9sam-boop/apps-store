@@ -101,7 +101,7 @@ function home(q){
   var list=APPS.filter(function(x){return !q||x.name.indexOf(q)>-1});
   if(!list.length)h+='<p class="muted" style="text-align:center;padding:30px">لا توجد نتائج</p>';
   list.forEach(function(x){
-    h+='<div class="card" onclick="location.hash=\'app='+esc(x.pkg)+'\'"><img src="'+esc(x.icon)+'" alt="" loading="lazy"><div class="inf"><h3>'+esc(x.name)+'</h3><small>'+esc(x.category||'أدوات')+' · '+esc(x.size)+'</small><small>'+ratingLine(x)+(x.downloads?' · <span class="n">'+esc(x.downloads)+' تحميل</span>':'')+'</small></div>'+(x.locked?'<span class="btn dis">قريباً</span>':'<span class="btn ghost">عرض</span>')+'</div>';
+    h+='<a class="card" href="app/'+esc(x.slug||'')+'.html"><img src="'+esc(x.icon)+'" alt="" loading="lazy"><div class="inf"><h3>'+esc(x.name)+'</h3><small>'+esc(x.category||'أدوات')+' · '+esc(x.size)+'</small><small>'+ratingLine(x)+(x.downloads?' · <span class="n">'+esc(x.downloads)+' تحميل</span>':'')+'</small></div>+(x.locked?'<span class="btn dis">قريباً</span>':'<span class="btn ghost">عرض</span>')+'</a>';
   });
   document.getElementById('app').innerHTML=h;
 }
