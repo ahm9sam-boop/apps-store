@@ -1,0 +1,127 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مسجل الصوت — Apps Store</title>
+<meta name="description" content="مسجل صوت: تسجيل وإيقاف مؤقت وعلامات، قص التسجيلات، تشغيل بسرعات، تخطّي الصمت، سلة مهملات، صيغتا M4A وWAV، ومايك بلوتوث.">
+<link rel="canonical" href="https://ahm9sam-boop.github.io/apps-store/app/sawti-recorder.html">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:#fff;color:#1f1f1f}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid #e8e8e8;padding:10px 16px;display:flex;align-items:center;gap:12px}
+header h1{margin:0;font-size:20px;color:#01875f;display:flex;align-items:center;gap:8px;cursor:pointer}
+header h1 small{font-size:11px;color:#5f6368;font-weight:normal}
+#search{flex:1;max-width:420px;border:0;background:#f1f3f4;border-radius:22px;padding:10px 18px;font-size:14px;font-family:inherit;outline:none}
+main{max-width:760px;margin:auto;padding:16px}
+.card{display:flex;align-items:center;gap:14px;padding:14px 8px;border-bottom:1px solid #f0f0f0;cursor:pointer}
+.card:hover{background:#f8f9fa}
+.card img{width:56px;height:56px;border-radius:14px;background:#f1f3f4;flex:none}
+.card .inf{flex:1;min-width:0}
+.card h3{margin:0;font-size:15px;font-weight:600}
+.card small{display:block;color:#5f6368;font-size:12px;margin-top:3px}
+.stars{color:#f9ab00;font-size:13px;letter-spacing:1px}
+.stars .n{color:#5f6368;font-size:12px;letter-spacing:0}
+.badge{background:#e6f4ea;color:#137333;border-radius:10px;font-size:11px;padding:2px 8px}
+.btn{display:inline-block;text-decoration:none;border:0;cursor:pointer;font-family:inherit;background:#01875f;color:#fff;font-size:14px;font-weight:600;padding:9px 26px;border-radius:20px;text-align:center}
+.btn.ghost{background:#fff;color:#01875f;border:1px solid #dadce0}
+.btn.dis{background:#f1f3f4!important;color:#9aa0a6!important;cursor:default}
+.btnrow{display:flex;gap:10px;margin:14px 0;flex-wrap:wrap}
+.dhead{display:flex;gap:16px;align-items:flex-start;margin-top:8px}
+.dhead img{width:84px;height:84px;border-radius:20px;background:#f1f3f4;flex:none}
+.dhead h2{margin:0 0 4px;font-size:22px}
+.dev{color:#01875f;font-size:13px;font-weight:600}
+.dmeta{display:flex;gap:0;margin:16px 0;border-top:1px solid #f0f0f0;border-bottom:1px solid #f0f0f0}
+.dmeta div{flex:1;text-align:center;padding:10px 4px;border-inline-start:1px solid #f0f0f0}
+.dmeta div:first-child{border-inline-start:0}
+.dmeta b{display:block;font-size:14px}
+.dmeta span{font-size:11px;color:#5f6368}
+.shots{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 12px;scrollbar-width:thin}
+.shots img{height:260px;border-radius:12px;border:1px solid #eee;flex:none}
+.sec{margin:18px 0}
+.sec h3{font-size:15px;margin:0 0 8px;display:flex;align-items:center;gap:6px}
+.sec p{font-size:14px;line-height:1.9;color:#3c4043;margin:0}
+.muted{color:#5f6368;font-size:12px}
+.rbox{display:flex;gap:24px;align-items:center;background:#f8f9fa;border-radius:16px;padding:16px;margin-bottom:12px}
+.rbig{font-size:44px;font-weight:700}
+.rbars{flex:1}
+.rbar{display:flex;align-items:center;gap:8px;font-size:11px;color:#5f6368}
+.rbar .tr{flex:1;height:8px;background:#e8eaed;border-radius:4px;overflow:hidden}
+.rbar .fl{height:100%;background:#f9ab00}
+.rev{border-top:1px solid #f0f0f0;padding:12px 0;font-size:13px}
+.rev b{font-size:13px}
+.rev p{margin:4px 0 0;color:#3c4043;line-height:1.8}
+.revform{background:#f8f9fa;border-radius:16px;padding:14px;margin-top:10px}
+.revform input,.revform textarea{width:100%;border:1px solid #dadce0;border-radius:10px;padding:9px 12px;font-family:inherit;font-size:13px;margin-bottom:8px;background:#fff;outline:none}
+.revform textarea{min-height:70px;resize:vertical}
+.starinput{font-size:24px;color:#dadce0;cursor:pointer;letter-spacing:4px;margin-bottom:8px;user-select:none}
+.starinput span.on{color:#f9ab00}
+table.info{width:100%;border-collapse:collapse;font-size:13px}
+table.info td{padding:8px 4px;border-bottom:1px solid #f0f0f0;color:#3c4043}
+table.info td:first-child{color:#5f6368;width:40%}
+code{display:block;direction:ltr;word-break:break-all;background:#f1f3f4;padding:8px;border-radius:8px;font-size:11px}
+details{margin-top:10px;font-size:13px}
+summary{cursor:pointer;color:#5f6368}
+.back{border:0;background:none;font-size:22px;cursor:pointer;color:#5f6368;padding:4px 8px}
+.how{background:#e8f0fe;border-radius:14px;padding:12px 14px;font-size:12.5px;color:#1a3c74;line-height:1.9;margin-top:14px}
+.how b{display:block;margin-bottom:4px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#202124;color:#fff;padding:10px 20px;border-radius:20px;font-size:13px;display:none;z-index:50}
+
+a.card{color:inherit}
+.page{max-width:760px;margin:auto;padding:16px}
+.dhead{display:flex;align-items:center;gap:14px;margin:6px 0 12px}
+.dhead img{width:84px;height:84px;border-radius:20px;background:#f1f3f4;flex:none}
+.dhead h1{margin:0;font-size:21px;line-height:1.35}
+.dev{color:#5f6368;font-size:13px;margin-top:4px}
+.muted{color:#5f6368;font-size:13px}
+.dmeta{display:flex;gap:26px;border-top:1px solid #eee;border-bottom:1px solid #eee;padding:12px 4px;margin:12px 0}
+.dmeta div{text-align:center;flex:1}
+.dmeta b{display:block;font-size:15px}
+.dmeta span{font-size:11.5px;color:#5f6368}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#01875f;color:#fff;
+ border-radius:22px;padding:11px 26px;font-size:14px;font-weight:600;font-family:inherit;border:0;cursor:pointer}
+.btn.ghost{background:#fff;color:#01875f;border:1px solid #d7dadc}
+.btn.dis{background:#f1f3f4;color:#5f6368;cursor:default}
+.shots{display:flex;gap:10px;overflow-x:auto;padding:6px 0 10px}
+.shots img{height:300px;border-radius:12px;border:1px solid #eee}
+.sec{margin:18px 0}
+.sec h2{font-size:15px;margin:0 0 6px}
+.sec p{margin:0;font-size:14px;line-height:1.75;color:#3c4043}
+table.info{width:100%;border-collapse:collapse;font-size:13.5px}
+table.info td{padding:9px 4px;border-bottom:1px solid #f0f0f0}
+table.info td:first-child{color:#5f6368;width:42%}
+details{margin-top:10px;font-size:13.5px}
+details summary{cursor:pointer;color:#01875f;padding:6px 0}
+details ul{margin:6px 0;padding-inline-start:20px;line-height:1.8}
+code{font-size:12px;word-break:break-all;background:#f1f3f4;padding:6px;display:block;border-radius:6px;margin-top:6px}
+.back{display:inline-block;margin:4px 0 10px;color:#01875f;font-size:13.5px}
+</style></head><body>
+<header><h1 onclick="location.href='../'">&#9654; Apps Store <small>تطبيقات أندرويد مجانية</small></h1></header>
+<div class="page">
+<a class="back" href="../">← كل التطبيقات في المتجر</a>
+<div class="dhead"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAABmJLR0QA/wD/AP+gvaeTAAAM3klEQVR42u3dfXAU5QHH8Wf33i+5uySXF0hCTJQYBALyZrRakJbwIii1iJ2JjA5GFIh9QcHO6KilKGJta1FQcFBaRRxfK9ooxBeEWiUg4UVeTAImJIEklwDJBS73snfbP+gwKWyye/fs3SbP/T7/ES53t7ff7D67ty+cLTmXAESK1/oNwMCGgIAKAgIqCAioICCggoCACgICKggIqCAgoIKAgAoCAioICKggIKCCgIAKAgIqCAioICCggoCACgICKggIqCAgoIKAgAoCAioICKggIKCCgIAKAgIqCAioICCggoCACgICKggIqCAgoIKAgAoCAioICKggIKCCgICKPtovkJfG3TbecEUqn27n0u1cmoNLt3M2C8JVX1d3yOUW2zpFl1t0ucUT7aGPvgvUtYlRfVEuSteJzh/M3z5eP3u8oTBHF9UJgL593xD8cE/gw71CbXMoGs+vfkB3FOkfudU0LAvd9C9HGoPPlfverxTUfVo1A5o+SvfkXNOI7KivFiFih5uEP7zn23YgqNYTqhNQ0VDdijtN1+cjnYFhV63w+Du+ymMqZKQzWZLonkF8Yo553X2WbCfGxQNGtpO/e6JRx4s7f6BtiCogg468Xmadf7NR6w8EInFjgT43jdt2QAhRbKhFHlBKIvfBQ9YphQatPweIXGGObuIw3Sf7hW5/hM8Q4RgoN43bsjQhLx2rLRbUuUKz/3y+PqI9RpEUYDaQTQ9aUQ8z8tL5N8qs5ojWJZFEsH6BZRR2D7Jl9BW6l0stEfxi2GOgJTONi4pNWk8vqG94ts4riLtqw9suCy+gn4/UvXSvheM4rScWomLSMN3euuCPrjAGQ2GswuwWsv4+C8+jHmbxPPdSqcUUzv7gMAIqm2pKd2DgzLgMB794Whg79pQGYbeQxVOxwzAuPHSLya54PK00oIdnmhxWrLzigsPKlU1Vup2kKKA0O7cIi594sniqMd2uaHmhKKBbx+nNBix+4ojDys0ap2gsrSigWWPwhVfcUTjT5QOymcnEa7DfOe5MvEZnUDDb5QOaeI3eqMf6K+4Y9dyk4fJrMfmAigtxnGGcmjVGjYAmXIX1V5xSMuvlA8pJxd7nOKVk1ss8wmQg2H8YtxxWziS3KSYTUIayvUnAKtkAZALC+ivOZSTJBKCX+302l0Ad54Tv67sb2gOn3QLNueMcIU67PifVUJhrSUpkcHNV9gsNmWkOReV8ai2V7+lcv7X9cINX9WcekWNeOCP1lvEOrSdRTQa5PwoG/2h60+UJ3r+2YXeNJ0rPf7jB++v1TZu2n1lXlmO3xsu+j3gZ4jSfDcx9ti569VxUWeP51Z/qTp0JaD3FMRIXAQUE8YE1DbWnfLF5uZqTvqWvNgWoBlcDRlwEtPytU9EY9PShssaz6r0Wrac7FtgPqPaU9+1/d8T+dV//8kxTe6QnDA8c7Ae0oaKd5uIBEQuJZG15m9ZTH3WMBySK4s5D57V69Z2Hzoki4yMhxgNqcPldnSpf1E25lg6hwcX4WozxgJo7NN6c1vwNRBvjATW1azz/2jpVuxph/8R4QBajxhOoY/wDZj0giDYEBFQQEFBBQEAFAQEVBARUEBBQQUBABQEBFQQEVBAQUEFAQAUBARUEBFQQEFBBQEAFAQEVBARUEBBQYe3qHDUnvXtqPb5AaESOuaggUeu38z+7qs8dafCajfyEfGt+plnrt6MmpgJa92nbcx+4Lv5zxnj7jLF2rd8UWbi24bP9XRf/+didGfcWp2r9plTDziqs9pS3Zz2EkE+/c1dWa3Za6gXfHD3Xsx5CyNPvtNa1xOg6ITHATkAH6rov/+GJNo1n1QmpM1Ml3+oAxU5AktfjOdOl8TX6Os5LnFjoDbBz5UB2Akq1S1xVzu3R+MRQt0eilTQHO0NPdgJKc0hcE7urW+OAJN9Amh0B9T+pUnOl06PxykLyDaRiCdQPpSdJzxUtr9DTy0un2dm5gR87ARn1fIKpf10WXTIfRwJvYOj+a+wERAgpzJW4W7We12xu6TiJly68QvEttQcCpgIqHiOx3zmo3RpMcvw19Vrtd46riKmAZoyTnjci0SCi3sZexWNssX8z0cNUQBlJhuFDTJf/3KjTYC0mOdAZlWtOT2JnBE0YC4j0shYLBEmKLaY3r0hJ1AlSe6CmjmFq/UXYC6hkUorkPaZ9AVFyV3U0ZKboPT6J8Y/FyN15U7K2n4/qWAso1a4vLXZe/vPz3tDYq6xlt0T9OIrFM5z5mWZvQGIAdP+0VCdD+6AvYC0gQsjimWkOqbstVezrMhi4Hc/kl0xKSjSrPCpKNHMlk5J2PJPP89yOQ+cuf0CKTXffNHYOA7qItT8IQojVxP92dtof35K418nftrSNzLGsmJf12NzBB+o9am2bcYSMzrWaTXzFPvea8nbJx/zutnSricE/VwYDIoTc8zPnxs9PN7ZJXCT6N680vrxoyE0jbKof8LrzUNeSDY2S/3XlIONdN6do/alEBYN/ExesXpCtlxo0e3zi/NUnNn5+Wt2Xe7WivfSFE16p+xoY9dzqBdlafx7RwmxAo/OsK+/OkvyvkMg99XbLIxtPCmrspfYLoSUbmla+2xoSpcdVfynNGp7D1NcXPTEbECFkzk+S5k/pdcXx/jcdM5cf++p7N81LfHnAPXP58Y8qO3t7wP3TnIzdhvcSbI6BLnp07qAfmnzf/iB9aP2xZn/pC43XXW1dMS9z6GBTWM9cc9L72Bunqo73dXTzT4cnLPtlhtafQXQxHhDPcy8vHvLAmobK3m+3u7vGM+2JYwXZpuuvthYVJNwwLLG3ey53nBMqq8/vqjlfWe2pPilzuP4NwxLWLBrCa3csQGwwHhAhxGbRbV6W9/imk5t3dPTxsOomX3WT7x9fniWEOG267FSj2Uh4woVChHBit19sOu1Xfoj+vMnJy0sytZ70WJAJqM3NyA33VszLKsgyL3+rubehbk+nu4Ltbg/X42geURQ5TtGyhOfIM/dk3nEjI19ZtMsFIDOIbmUlIELIvMnOTQ/nJZrltxsuz4XjOCWHxtqt/KaHc5mphxDS0C6z0JX5NF0d7ARECCkqSPjiqaF3TUrW9/m9Kqf4hxfpdWTe5OQvnsovKkjQeirVJLsE4WzJuX0/onGtzWFlbSR4otX3/BbXx3s6JcOQXGH1thbjOPHW6xzLbs/IdBq1niyVdXrEIWVdfT9GPqC9KxPyB8f0YJqYaT7j31rVtXVv597jHlGUGfFc8kOOE8cPTZg+zj5jnD2DrWPELqptDo57VObiAvJbYQcbQqwGNDjFOH+Kc/4U5+lOYWuVe2uVu7LmXDDU1+JWx4vXD0ucPtY+faw9xcb4NuzBBvmtTvkl0Jwi/caFVq2nJXZazgZWvdfy8e5L91DPLrI/MmfQoGQ2FzaS5q/zvF8pc9N0+U2Szw4KfoGpoXTfBiUbJE9yddr1cVWPXxArDgiyD5MPyN1Ndh5l/N7VcLmdR4NdXvmHKfoy9V/7NL77OsSewpmuKKBP9glanmEOMSeKYnmV/PqLKAyopUNctcWv5JHAhlVb/K2dihYZSo8HWlvhc3Wyc10t6EObO7Rmm9JLAyoNyN1N/lqOhVBcePpDn5Lh8wVhHJH46nZ/fRsWQow70R76+1dhbDOFEZBPIAs3dAfiaZ9QvAkI4oJXukPhzOHwjon+pia4bLPipRsMNMs2e3fVhrfPL+yD6l/bHnjzawyGGPTadv9r28Pe4RfJWRkPveHdX8/yvulrr5T47m90HstfCH5bIyx9M5J1SyQBdftJyYueNjezA+ri0bZUx/8dgOC06YpHM3VhqJ6aTodK1nQLES0T5L+N743NTDY9aJ08gs1DGlo7Au9+ffZIo48QMnyIae5Nyawe9LPjqFDygkf5dvslIg+IEMJz4pNzzEtmhndGFfQfqz/1PfmuV8mJBr3RmSxJEf+ySLivjgSPtwanX6vXsX4CFGP8gli6vvulioBIqGYcVUAXHG4KfbBbyErhrmb0wEX2lFcF7nqx+z81KmwJUa3CLlE0VPdsiXlsHjLqv6rqgr/f7K08ptpGtJoBXfCLCfqls0yjcpBR/7K/Pvj8J75/7lF0kIZy6gd0weBkbspI3ZSR+ptH6JMTWL4GSH/W4RG3Hwp8fkjYdjDoUnZ4RriiFVBPE67S5Q/i89K5vHQ+N5W/Mp1PtSMp9bW7Qz+6QvXtoTpXqN4l1rYEdx+P+r66WAQEDMOSAKggIKCCgIAKAgIqCAioICCggoCACgICKggIqCAgoIKAgAoCAioICKggIKCCgIAKAgIqCAioICCggoCACgICKggIqCAgoIKAgAoCAioICKggIKCCgIAKAgIqCAioICCggoCACgICKggIqCAgoIKAgAoCAioICKggIKDyXx60qxbpj7pNAAAAAElFTkSuQmCC" alt="مسجل الصوت"><div>
+  <h1>مسجل الصوت</h1>
+  <div class="dev">Apps Store</div>
+  <div class="muted">نسخة تجريبية · يحتوي على إعلانات</div>
+</div></div>
+<div class="dmeta">
+  <div><b>5.2 MB</b><span>الحجم</span></div>
+  <div><b>1.2.1</b><span>الإصدار</span></div>
+  <div><b>أدوات</b><span>التصنيف</span></div>
+</div>
+<div class="btnrow"><a class="btn" href="https://github.com/ahm9sam-boop/apps-store/releases/download/sawti-recorder-1.2.1/6-sawti-recorder-1.2.1-vc5.apk" rel="noopener">تحميل APK</a></div>
+<div class="shots"><img src="https://github.com/ahm9sam-boop/apps-store/releases/download/sawti-recorder-1.0.0/2-s1-record.png" alt="لقطة من مسجل الصوت" loading="lazy"><img src="https://github.com/ahm9sam-boop/apps-store/releases/download/sawti-recorder-1.0.0/3-s2-list.png" alt="لقطة من مسجل الصوت" loading="lazy"><img src="https://github.com/ahm9sam-boop/apps-store/releases/download/sawti-recorder-1.0.0/4-s3-player.png" alt="لقطة من مسجل الصوت" loading="lazy"><img src="https://github.com/ahm9sam-boop/apps-store/releases/download/sawti-recorder-1.0.0/5-s4-settings.png" alt="لقطة من مسجل الصوت" loading="lazy"></div>
+<div class="sec"><h2>حول هذا التطبيق</h2><p>مسجل صوت: تسجيل وإيقاف مؤقت وعلامات، قص التسجيلات، تشغيل بسرعات، تخطّي الصمت، سلة مهملات، صيغتا M4A وWAV، ومايك بلوتوث.</p></div>
+<div class="sec"><h2>ما الجديد</h2><p>إعلانات Start.io: بانر أعلى وأسفل القايمة والإعدادات وإعلان بيني بعدد محدود (مرة كل ٤ دقايق على الأكثر) بعد حفظ التسجيل. مفيش إعلانات وقت التسجيل. بيتحدث فوق النسخ القديمة عادي.</p></div>
+<div class="sec"><h2>معلومات التطبيق</h2>
+<table class="info">
+<tr><td>اسم الحزمة</td><td dir="ltr">com.sawti.recorder</td></tr>
+<tr><td>الإصدار</td><td>1.2.1</td></tr>
+<tr><td>الحجم</td><td>5.2 MB</td></tr>
+<tr><td>آخر تحديث</td><td>3 ديسمبر 2026</td></tr>
+<tr><td>المطوّر</td><td>Apps Store</td></tr>
+</table>
+<details><summary>الأذونات (7)</summary><ul><li>الميكروفون (لتسجيل الصوت)</li><li>البلوتوث (لتسجيل بمايك سماعة بلوتوث)</li><li>الإنترنت</li><li>الإشعارات</li><li>خدمة تعمل في الخلفية أثناء التسجيل</li><li>منع الجهاز من النوم أثناء التسجيل</li><li>معرّف الإعلانات (من مكتبة داخل التطبيق)</li></ul></details>
+<details><summary>SHA-256</summary><code>f000e818530e1b4b071b14c248f4d973e76f4887d8471244f4d63fafb3f27b2a</code></details>
+</div>
+<p class="muted">كل التطبيقات في <a href="../" style="color:#01875f">متجر Apps Store</a>.</p>
+</div></body></html>
