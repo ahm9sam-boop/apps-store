@@ -1,0 +1,127 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ذاكر بذكاء - مساعد المذاكرة الذكي — Apps Store</title>
+<meta name="description" content="تطبيق أندرويد أصلي (Native) قيد الإصلاح. التثبيت مقفول مؤقتاً لحد ما يتصلح.">
+<link rel="canonical" href="https://ahm9sam-boop.github.io/apps-store/app/zakir-smart.html">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:#fff;color:#1f1f1f}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;background:#fff;z-index:10;border-bottom:1px solid #e8e8e8;padding:10px 16px;display:flex;align-items:center;gap:12px}
+header h1{margin:0;font-size:20px;color:#01875f;display:flex;align-items:center;gap:8px;cursor:pointer}
+header h1 small{font-size:11px;color:#5f6368;font-weight:normal}
+#search{flex:1;max-width:420px;border:0;background:#f1f3f4;border-radius:22px;padding:10px 18px;font-size:14px;font-family:inherit;outline:none}
+main{max-width:760px;margin:auto;padding:16px}
+.card{display:flex;align-items:center;gap:14px;padding:14px 8px;border-bottom:1px solid #f0f0f0;cursor:pointer}
+.card:hover{background:#f8f9fa}
+.card img{width:56px;height:56px;border-radius:14px;background:#f1f3f4;flex:none}
+.card .inf{flex:1;min-width:0}
+.card h3{margin:0;font-size:15px;font-weight:600}
+.card small{display:block;color:#5f6368;font-size:12px;margin-top:3px}
+.stars{color:#f9ab00;font-size:13px;letter-spacing:1px}
+.stars .n{color:#5f6368;font-size:12px;letter-spacing:0}
+.badge{background:#e6f4ea;color:#137333;border-radius:10px;font-size:11px;padding:2px 8px}
+.btn{display:inline-block;text-decoration:none;border:0;cursor:pointer;font-family:inherit;background:#01875f;color:#fff;font-size:14px;font-weight:600;padding:9px 26px;border-radius:20px;text-align:center}
+.btn.ghost{background:#fff;color:#01875f;border:1px solid #dadce0}
+.btn.dis{background:#f1f3f4!important;color:#9aa0a6!important;cursor:default}
+.btnrow{display:flex;gap:10px;margin:14px 0;flex-wrap:wrap}
+.dhead{display:flex;gap:16px;align-items:flex-start;margin-top:8px}
+.dhead img{width:84px;height:84px;border-radius:20px;background:#f1f3f4;flex:none}
+.dhead h2{margin:0 0 4px;font-size:22px}
+.dev{color:#01875f;font-size:13px;font-weight:600}
+.dmeta{display:flex;gap:0;margin:16px 0;border-top:1px solid #f0f0f0;border-bottom:1px solid #f0f0f0}
+.dmeta div{flex:1;text-align:center;padding:10px 4px;border-inline-start:1px solid #f0f0f0}
+.dmeta div:first-child{border-inline-start:0}
+.dmeta b{display:block;font-size:14px}
+.dmeta span{font-size:11px;color:#5f6368}
+.shots{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 12px;scrollbar-width:thin}
+.shots img{height:260px;border-radius:12px;border:1px solid #eee;flex:none}
+.sec{margin:18px 0}
+.sec h3{font-size:15px;margin:0 0 8px;display:flex;align-items:center;gap:6px}
+.sec p{font-size:14px;line-height:1.9;color:#3c4043;margin:0}
+.muted{color:#5f6368;font-size:12px}
+.rbox{display:flex;gap:24px;align-items:center;background:#f8f9fa;border-radius:16px;padding:16px;margin-bottom:12px}
+.rbig{font-size:44px;font-weight:700}
+.rbars{flex:1}
+.rbar{display:flex;align-items:center;gap:8px;font-size:11px;color:#5f6368}
+.rbar .tr{flex:1;height:8px;background:#e8eaed;border-radius:4px;overflow:hidden}
+.rbar .fl{height:100%;background:#f9ab00}
+.rev{border-top:1px solid #f0f0f0;padding:12px 0;font-size:13px}
+.rev b{font-size:13px}
+.rev p{margin:4px 0 0;color:#3c4043;line-height:1.8}
+.revform{background:#f8f9fa;border-radius:16px;padding:14px;margin-top:10px}
+.revform input,.revform textarea{width:100%;border:1px solid #dadce0;border-radius:10px;padding:9px 12px;font-family:inherit;font-size:13px;margin-bottom:8px;background:#fff;outline:none}
+.revform textarea{min-height:70px;resize:vertical}
+.starinput{font-size:24px;color:#dadce0;cursor:pointer;letter-spacing:4px;margin-bottom:8px;user-select:none}
+.starinput span.on{color:#f9ab00}
+table.info{width:100%;border-collapse:collapse;font-size:13px}
+table.info td{padding:8px 4px;border-bottom:1px solid #f0f0f0;color:#3c4043}
+table.info td:first-child{color:#5f6368;width:40%}
+code{display:block;direction:ltr;word-break:break-all;background:#f1f3f4;padding:8px;border-radius:8px;font-size:11px}
+details{margin-top:10px;font-size:13px}
+summary{cursor:pointer;color:#5f6368}
+.back{border:0;background:none;font-size:22px;cursor:pointer;color:#5f6368;padding:4px 8px}
+.how{background:#e8f0fe;border-radius:14px;padding:12px 14px;font-size:12.5px;color:#1a3c74;line-height:1.9;margin-top:14px}
+.how b{display:block;margin-bottom:4px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#202124;color:#fff;padding:10px 20px;border-radius:20px;font-size:13px;display:none;z-index:50}
+
+a.card{color:inherit}
+.page{max-width:760px;margin:auto;padding:16px}
+.dhead{display:flex;align-items:center;gap:14px;margin:6px 0 12px}
+.dhead img{width:84px;height:84px;border-radius:20px;background:#f1f3f4;flex:none}
+.dhead h1{margin:0;font-size:21px;line-height:1.35}
+.dev{color:#5f6368;font-size:13px;margin-top:4px}
+.muted{color:#5f6368;font-size:13px}
+.dmeta{display:flex;gap:26px;border-top:1px solid #eee;border-bottom:1px solid #eee;padding:12px 4px;margin:12px 0}
+.dmeta div{text-align:center;flex:1}
+.dmeta b{display:block;font-size:15px}
+.dmeta span{font-size:11.5px;color:#5f6368}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#01875f;color:#fff;
+ border-radius:22px;padding:11px 26px;font-size:14px;font-weight:600;font-family:inherit;border:0;cursor:pointer}
+.btn.ghost{background:#fff;color:#01875f;border:1px solid #d7dadc}
+.btn.dis{background:#f1f3f4;color:#5f6368;cursor:default}
+.shots{display:flex;gap:10px;overflow-x:auto;padding:6px 0 10px}
+.shots img{height:300px;border-radius:12px;border:1px solid #eee}
+.sec{margin:18px 0}
+.sec h2{font-size:15px;margin:0 0 6px}
+.sec p{margin:0;font-size:14px;line-height:1.75;color:#3c4043}
+table.info{width:100%;border-collapse:collapse;font-size:13.5px}
+table.info td{padding:9px 4px;border-bottom:1px solid #f0f0f0}
+table.info td:first-child{color:#5f6368;width:42%}
+details{margin-top:10px;font-size:13.5px}
+details summary{cursor:pointer;color:#01875f;padding:6px 0}
+details ul{margin:6px 0;padding-inline-start:20px;line-height:1.8}
+code{font-size:12px;word-break:break-all;background:#f1f3f4;padding:6px;display:block;border-radius:6px;margin-top:6px}
+.back{display:inline-block;margin:4px 0 10px;color:#01875f;font-size:13.5px}
+</style></head><body>
+<header><h1 onclick="location.href='../'">&#9654; Apps Store <small>تطبيقات أندرويد مجانية</small></h1></header>
+<div class="page">
+<a class="back" href="../">← كل التطبيقات في المتجر</a>
+<div class="dhead"><img src="https://raw.githubusercontent.com/ahm9sam-boop/zakir-bezaka-global/main/public/pwa-192x192.png" alt="ذاكر بذكاء - مساعد المذاكرة الذكي"><div>
+  <h1>ذاكر بذكاء - مساعد المذاكرة الذكي</h1>
+  <div class="dev">Apps Store</div>
+  <div class="muted">نسخة تجريبية · يحتوي على إعلانات · التثبيت مقفول مؤقتاً</div>
+</div></div>
+<div class="dmeta">
+  <div><b>11.3 MB</b><span>الحجم</span></div>
+  <div><b>2.1.3</b><span>الإصدار</span></div>
+  <div><b>تعليم</b><span>التصنيف</span></div>
+</div>
+<div class="btnrow"><span class="btn dis">التثبيت مقفول مؤقتاً</span></div>
+
+<div class="sec"><h2>حول هذا التطبيق</h2><p>تطبيق أندرويد أصلي (Native) قيد الإصلاح. التثبيت مقفول مؤقتاً لحد ما يتصلح.</p></div>
+<div class="sec"><h2>ما الجديد</h2><p>التثبيت مقفول مؤقتاً لحد ما يتصلح التطبيق.</p></div>
+<div class="sec"><h2>معلومات التطبيق</h2>
+<table class="info">
+<tr><td>اسم الحزمة</td><td dir="ltr">com.zakir.smart</td></tr>
+<tr><td>الإصدار</td><td>2.1.3</td></tr>
+<tr><td>الحجم</td><td>11.3 MB</td></tr>
+<tr><td>آخر تحديث</td><td>3 ديسمبر 2026</td></tr>
+<tr><td>المطوّر</td><td>Apps Store</td></tr>
+</table>
+<details><summary>الأذونات (6)</summary><ul><li>الإنترنت (للاتصال بالخدمة)</li><li>الإشعارات (تذكيرات المذاكرة)</li><li>تنبيهات دقيقة (مواعيد التذكير)</li><li>الاهتزاز</li><li>التشغيل بعد إعادة تشغيل الجهاز (لاستمرار التذكيرات)</li><li>الميكروفون (لتسجيل المحاضرات)</li></ul></details>
+<details><summary>SHA-256</summary><code>5d2c7a901a4097f832c0b0e45e049621c040cf7ec5b761c45e1d06eb7005af88</code></details>
+</div>
+<p class="muted">كل التطبيقات في <a href="../" style="color:#01875f">متجر Apps Store</a>.</p>
+</div></body></html>
