@@ -28,7 +28,8 @@
    "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.8.3/6-noorislam-home.png",
    "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.8.3/7-noorislam-quran.png",
    "https://github.com/ahm9sam-boop/apps-store/releases/download/noorislam-1.8.3/8-noorislam-azkar.png"
-  ]
+  ],
+  "slug": "nour-islam"
  },
  {
   "name": "ذاكر بذكاء - مساعد المذاكرة الذكي",
@@ -54,7 +55,8 @@
   "beta": true,
   "updated": "3 ديسمبر 2026",
   "whats_new": "التثبيت مقفول مؤقتاً لحد ما يتصلح التطبيق.",
-  "contains_ads": true
+  "contains_ads": true,
+  "slug": "zakir-smart"
  },
  {
   "name": "ملفاتي قارئ PDF",
@@ -85,7 +87,8 @@
    "https://github.com/ahm9sam-boop/apps-store/releases/download/malafati-1.2.5/malafati-shot2.png",
    "https://github.com/ahm9sam-boop/apps-store/releases/download/malafati-1.2.5/malafati-shot3.png"
   ],
-  "locked": false
+  "locked": false,
+  "slug": "malafati-pdf"
  },
  {
   "name": "مسجل الصوت",
@@ -118,7 +121,8 @@
    "https://github.com/ahm9sam-boop/apps-store/releases/download/sawti-recorder-1.0.0/4-s3-player.png",
    "https://github.com/ahm9sam-boop/apps-store/releases/download/sawti-recorder-1.0.0/5-s4-settings.png"
   ],
-  "locked": false
+  "locked": false,
+  "slug": "sawti-recorder"
  },
  {
   "name": "عيدية - بطاقات تهنئة باسمك",
@@ -137,7 +141,8 @@
   "category": "ترفيه",
   "contains_ads": false,
   "developer": "Apps Store",
-  "updated": "28 نوفمبر 2026"
+  "updated": "28 نوفمبر 2026",
+  "slug": "eideya"
  },
  {
   "name": "الآلة الحاسبة العلمية (Casio fx-991)",
@@ -164,6 +169,7 @@
    "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/4-v5-graph.png",
    "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/5-v5-equation.png",
    "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/6-v5-mode-menu.png"
-  ]
+  ],
+  "slug": "scientific-calculator"
  }
 ]
