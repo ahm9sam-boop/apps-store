@@ -170,5 +170,28 @@
    "https://github.com/ahm9sam-boop/apps-store/releases/download/calculator-5.0/6-v5-mode-menu.png"
   ],
   "slug": "scientific-calculator"
+ },
+ {
+  "name": "توك توك مصر",
+  "desc": "لعبة توك توك في شوارع مصر: اسوق في الزحمة، خد الشوارع الجانبية، وكمّل مشوارك. مجانية بالكامل وبدون إنترنت.",
+  "version": "1.0",
+  "size": "21.8 MB",
+  "icon": "https://zakir-smart-ai-32583-tuktuk-masr-web.static.hf.space/tuktuk.png",
+  "apk": "https://zakir-smart-ai-32583-tuktuk-masr-web.static.hf.space/tuktuk-masr-1.0.apk",
+  "sha256": "bdf9899ba57dfaf5077a0a018fd4e96664270961a352cfe71f490cd8ad1e4586",
+  "code": 1,
+  "pkg": "io.github.ahm9sam.tuktukmasr",
+  "category": "ألعاب",
+  "contains_ads": false,
+  "developer": "Apps Store",
+  "updated": "9 ديسمبر 2026",
+  "perms": [],
+  "whats_new": "أول إصدار: أكتر من 200 ميزة، شوارع كاملة، وتحويل في الشوارع الجانبية.",
+  "screenshots": [
+   "https://zakir-smart-ai-32583-tuktuk-masr-web.static.hf.space/tuktuk-shot1.png",
+   "https://zakir-smart-ai-32583-tuktuk-masr-web.static.hf.space/tuktuk-shot2.png"
+  ],
+  "slug": "tuktuk-masr",
+  "locked": false
  }
 ]
